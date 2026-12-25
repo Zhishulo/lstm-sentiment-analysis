@@ -8,7 +8,7 @@ A systematic LSTM sentiment-classification study on Sentiment140 (1.6M tweets): 
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-1.9%2B-orange)
-![License](https://img.shields.io/badge/License-MIT-green)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 ---
 
@@ -68,4 +68,4 @@ python improved_lstm_sentiment.py
 
 ## 开源协议 | License
 
-本项目基于 [MIT License](LICENSE) 开源。
+本项目基于 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE) 发布。
